@@ -1,0 +1,12 @@
+# Build output
+bin/
+obj/
+
+# MDK machine-local settings
+mdk.local.ini
+
+# IDE
+.vs/
+.idea/
+*.user
+*.suo
